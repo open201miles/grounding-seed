@@ -3,7 +3,7 @@
 
 # grounding-seed
 
-[![CI: Multi-OS](https://github.com/ellmos-ai/grounding-seed/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/grounding-seed/actions/workflows/ci.yml)
+[![CI: Multi-OS](https://github.com/open201miles/grounding-seed/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/grounding-seed/actions/workflows/ci.yml)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -31,7 +31,7 @@ Verbund ertragreicher (Team-lead-Formulierung, Nachtrag zu T-20260815-371628859,
 2026-08-15 -- als Bildspender gekennzeichnet, hier als knappste Fassung des
 Gesamtziels uebernommen).
 
-**Verhaeltnis zu [`source-resolver`](https://github.com/ellmos-ai/source-resolver):**
+**Verhaeltnis zu [`source-resolver`](https://github.com/open201miles/source-resolver):**
 `source-resolver` beantwortet EINE Frage: "welche Komponente erfuellt hier Rolle X?"
 -- die Aufloesungs-Engine. `grounding-seed` ist der LEBENSZYKLUS drumherum: Bedarf
 erkennen -> suchen -> verbinden -> selbst anlegen, wenn nichts da -> spaeter
@@ -266,7 +266,7 @@ Datenbank-/Dienst-Erreichbarkeitscheck -- siehe "Was hier bewusst fehlt".
 Verbindungen entstehen nicht nur durch Suchen (oben) -- der Nutzer verbindet oft
 schon durch die blosse NUTZUNG ("nutze USMC und mach das und das und die
 Policies dafuer"). Der eigenstaendige Skill
-[`organic-growth@0.1.0`](https://github.com/ellmos-ai/skills/tree/main/skills/infrastructure/organic-growth)
+[`organic-growth@0.1.0`](https://github.com/open201miles/skills/tree/main/skills/infrastructure/organic-growth)
 achtet im aktiven Kontextfenster genau darauf -- ruft aber selbst nie
 `grounding-seed` oder ein anderes Modul namentlich auf (siehe "Abhaengigkeit
 nur in eine Richtung" unten). **Die Bruecke schlaegt der Agent, der beide zur

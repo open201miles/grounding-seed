@@ -19,7 +19,7 @@ We take the security of `grounding-seed` seriously. If you identify a potential 
 
 - **Primary Contact:** [security@open-bricks.org](mailto:security@open-bricks.org)
 - **Maintainer:** [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Advisory:** [ellmos-ai/grounding-seed Advisories](https://github.com/ellmos-ai/grounding-seed/security/advisories)
+- **GitHub Advisory:** [open201miles/grounding-seed Advisories](https://github.com/open201miles/grounding-seed/security/advisories)
 
 #### Response Commitments & SLA
 - **Initial Response:** Within 48 hours.
@@ -51,7 +51,7 @@ Wir nehmen die Sicherheit von `grounding-seed` sehr ernst. Falls Sie eine potenz
 
 - **Primärer Kontakt:** [security@open-bricks.org](mailto:security@open-bricks.org)
 - **Maintainer:** [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Security Advisories:** [ellmos-ai/grounding-seed Advisories](https://github.com/ellmos-ai/grounding-seed/security/advisories)
+- **GitHub Security Advisories:** [open201miles/grounding-seed Advisories](https://github.com/open201miles/grounding-seed/security/advisories)
 
 #### Reaktionszeiten & SLA
 - **Erste Rückmeldung:** Innerhalb von 48 Stunden.

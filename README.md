@@ -3,7 +3,7 @@
 
 # grounding-seed
 
-[![CI: Multi-OS](https://github.com/ellmos-ai/grounding-seed/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/grounding-seed/actions/workflows/ci.yml)
+[![CI: Multi-OS](https://github.com/open201miles/grounding-seed/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/grounding-seed/actions/workflows/ci.yml)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
@@ -31,7 +31,7 @@ addendum to T-20260815-371628859, 2026-08-15 -- marked as non-binding
 inspirational material, adopted here as the tightest statement of the overall
 goal so far).
 
-**Relationship to [`source-resolver`](https://github.com/ellmos-ai/source-resolver):**
+**Relationship to [`source-resolver`](https://github.com/open201miles/source-resolver):**
 `source-resolver` answers ONE question: "which component fulfills role X here?" --
 it's the resolution engine. `grounding-seed` is the LIFECYCLE around it: recognize
 need -> search -> connect -> self-provision if nothing found -> migrate later ->
@@ -263,7 +263,7 @@ database/service reachability check -- see "What's deliberately missing".
 **Optional third source -- the usage trace (`fertilizer.py`, T-20260815-316117714):**
 connections don't only arise from searching (above) -- the user often ties them
 together simply by USING them together ("use USMC and do X and the policies for
-it"). The standalone skill [`organic-growth@0.1.0`](https://github.com/ellmos-ai/skills/tree/main/skills/infrastructure/organic-growth)
+it"). The standalone skill [`organic-growth@0.1.0`](https://github.com/open201miles/skills/tree/main/skills/infrastructure/organic-growth)
 watches for exactly that inside the active context window -- but it never calls
 or imports `grounding-seed`, or any other module by name (see "One-way
 dependency" below). **The bridge is made by whichever agent happens to have

@@ -10,7 +10,7 @@ Ecosystem: ellmos-ai / open-bricks
 
 ## Summary
 
-`grounding-seed` gives a module, skill, or repo the lifecycle it needs to survive when copied into unknown soil: recognize a need, search for a canonical source, connect to it, self-provision a minimal local store when nothing is found, and migrate later if the environment changes. Where [`source-resolver`](https://github.com/ellmos-ai/source-resolver) is importable, `grounding-seed` delegates to it fully; the bundled minimal staging order runs only in the fully isolated case, and is provably shape-identical to `source-resolver`'s ladder (see `tests/test_ladder_parity.py`).
+`grounding-seed` gives a module, skill, or repo the lifecycle it needs to survive when copied into unknown soil: recognize a need, search for a canonical source, connect to it, self-provision a minimal local store when nothing is found, and migrate later if the environment changes. Where [`source-resolver`](https://github.com/open201miles/source-resolver) is importable, `grounding-seed` delegates to it fully; the bundled minimal staging order runs only in the fully isolated case, and is provably shape-identical to `source-resolver`'s ladder (see `tests/test_ladder_parity.py`).
 
 ## Key Features & Architecture
 
