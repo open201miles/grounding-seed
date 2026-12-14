@@ -17,11 +17,14 @@
 
 We take the security of `grounding-seed` seriously. If you identify a potential vulnerability, please report it responsibly rather than opening a public issue.
 
-- **Primary Contact:** [security@open-bricks.org](mailto:security@open-bricks.org)
-- **Maintainer:** [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Advisory:** [open201miles/grounding-seed Advisories](https://github.com/open201miles/grounding-seed/security/advisories)
+- **GitHub Advisory:** [Report a vulnerability](https://github.com/open201miles/grounding-seed/security/advisories/new)
+- **Fallback if that link shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/grounding-seed/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
 
-#### Response Commitments & SLA
+There is currently no monitored security mailbox; please do not report by e-mail.
+
+#### Response Targets
+These are best-effort maintainer targets, not a contractual guarantee.
+
 - **Initial Response:** Within 48 hours.
 - **Triage & Severity Assessment:** Within 5 business days.
 - **Remediation & Advisory Release:** Coordinated disclosure after verified fix.
@@ -49,11 +52,14 @@ We take the security of `grounding-seed` seriously. If you identify a potential 
 
 Wir nehmen die Sicherheit von `grounding-seed` sehr ernst. Falls Sie eine potenzielle Schwachstelle finden, bitten wir um eine verantwortungsvolle Meldung abseits öffentlicher Issues.
 
-- **Primärer Kontakt:** [security@open-bricks.org](mailto:security@open-bricks.org)
-- **Maintainer:** [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Security Advisories:** [open201miles/grounding-seed Advisories](https://github.com/open201miles/grounding-seed/security/advisories)
+- **GitHub Security Advisories:** [Schwachstelle melden](https://github.com/open201miles/grounding-seed/security/advisories/new)
+- **Ausweichweg, falls der Link kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): Eröffnen Sie eine [detailfreie Kontaktanfrage](https://github.com/open201miles/grounding-seed/issues/new?title=Security%20contact%20request), die nur die Worte "Security contact request" enthält - keine Details zur Lücke, keine Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen privaten Kanal.
 
-#### Reaktionszeiten & SLA
+Derzeit gibt es kein überwachtes Security-Postfach; bitte nicht per E-Mail melden.
+
+#### Reaktionsziele
+Bemühensziele der Maintainer, keine vertragliche Garantie.
+
 - **Erste Rückmeldung:** Innerhalb von 48 Stunden.
 - **Triage & Einstufung:** Innerhalb von 5 Werktagen.
 - **Patch & Advisory:** Koordinierte Veröffentlichung nach verifiziertem Fix.
