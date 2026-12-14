@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Security contact fallback - 2026-12-14
+
+- `SECURITY.md` no longer names `security@open-bricks.org` and `lukas@open-bricks.org`, which do not accept mail. Reports go through the GitHub advisory form; if private reporting is not enabled, through a detail-free "Security contact request" issue. There is no monitored mailbox. The 48-hour / 5-business-day times are best-effort targets, not a contractual guarantee. `test_security_policy_bilingual_and_complete` checks the links and the absence of the dead addresses (no new test function, so the documented test count is unchanged).
+
 ## [0.3.4] - 2026-09-11
 
 Pfad-A-Hygiene, CI-Matrix-Härtung, .gitignore-Schutz und Vertragstest-Erweiterung (GITHUBBOT_ONE_REPO_CLEANER):

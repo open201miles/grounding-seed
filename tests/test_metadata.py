@@ -97,7 +97,13 @@ def test_security_policy_bilingual_and_complete():
     assert "## Deutsch" in content
     assert "48 hours" in content or "48-Stunden" in content or "48 Stunden" in content
     assert "5 business days" in content or "5 Werktagen" in content
-    assert "security@open-bricks.org" in content
+    repo = "https://github.com/open201miles/grounding-seed"
+    assert content.count(f"{repo}/security/advisories/new") == 2
+    assert content.count(f"{repo}/issues/new?title=Security%20contact%20request") == 2
+    assert "no monitored security mailbox" in content
+    assert "best-effort" in content
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in content
     assert "Local-First" in content
     assert "Non-Elevation" in content or "ohne Sonderrechte" in content
     assert "abwehren" in content
